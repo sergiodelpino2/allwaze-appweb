@@ -1,0 +1,72 @@
+@use "../../styles/variables" as *;
+
+.HeaderApp {
+    position: absolute;
+    width: 100vw;
+    height:$heightHeader;
+    left: 0px;
+    top: 0px;
+    box-shadow: inset 0px $heightHeader 30px -30px rgba(0, 0, 0, 0.6);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    z-index: 1000;
+    color: $blanco;
+}
+
+.HeaderApp_logo_container{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    // border: 1px solid green;
+}
+
+.HeaderApp_info_container{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: end;
+}
+
+.HeaderApp_name_container{
+    height: 100%;
+    width: 30%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.HeaderApp_titlelink {
+    text-decoration: none;
+    align-items: center;
+    @include bigtitle;
+    letter-spacing: 0.5vh;
+    // background-image: $gradiente-titulo;
+    // background-clip: text;
+    // -webkit-background-clip: text;
+    // color: transparent;
+    color: $dark-background;
+}
+
+.HeaderApp_logo {
+    height: 2.9vh;
+    width: auto;
+    align-self: center;
+    filter: invert(100%);
+}
+
+.HeaderApp_datetimeInfo{
+    height: 2.9vh;
+    width: auto;
+    align-self: center;
+    font-size: small;
+    color: $dark-background;
+}

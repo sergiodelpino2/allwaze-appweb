@@ -1,0 +1,161 @@
+
+@use "../../styles/variables" as *;
+
+.InitButton_container{
+    height: 6vh;
+    width: 20vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 4vh;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    color: $dark-background;
+    background-color: #ffffff77;
+    box-shadow: 0px 0px 20px rgba(178,186,194,0.2),
+    0px 0px 20px rgba(255,255,255,0.4);
+    @include title;
+    transition-duration: 0.5s;
+    z-index: 9999;
+    // border: 1px solid fuchsia;
+}
+
+.InitButton_container:hover{
+    font-size: 2vh;
+    background-color: #ffffffaf;
+    box-shadow: 0px 0px 30px rgba(178,186,194,0.3),
+    0px 0px 30px rgba(255,255,255,0.5);
+    .InitButton_text{
+        width: 60%;
+    }
+}
+
+.InitButton_container:active{
+    box-shadow: 4px 4px 100px rgba(178,186,194,0.4),
+    -4px -4px 100px rgba(255,255,255,0.6);
+}
+
+.InitButton_text{
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    height: 3vh;
+    width: 50%;
+    transition-duration: 0.5s;
+    // border: 1px solid fuchsia;
+}
+
+.InitButton_icon_container{
+    height: 3vh;
+    width: 3vh;
+}
+
+.InitButton_icon{
+    width: 100%;
+    height: auto;
+    color: $dark-background;
+}
+
+
+.InfoButton_container{
+    height: 10vh;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    text-decoration: none;
+    border: none;
+    background: none;
+    transition-duration: 0.5s;
+    z-index: 9999;
+    cursor: pointer;
+    // border: 1px solid fuchsia;
+}
+
+.InfoButton_text{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 3vh;
+    width: auto;
+    color: $blanco;
+    @include subTitle;
+    letter-spacing: 0.5vh;
+    // border: 1px solid fuchsia;
+}
+
+.InfoButton_icon_container{
+    height: 3vh;
+    width: 3vh;
+    animation: bote 3s ease-in-out infinite;
+    // border: 1px solid fuchsia;
+}
+
+@keyframes bote {
+    0%, 100% {
+      transform: translateY(0);      /* Posición inicial y final */
+    }
+    50% {
+      transform: translateY(-15px);  /* Punto más alto del salto (cambia el valor para que salte más o menos) */
+    }
+  }
+
+.InfoButton_icon{
+    width: 100%;
+    height: auto;
+    color: $blanco;
+}
+
+.ExpandButton_container{
+    height: 4vh;
+    width: 3vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    border: none;
+    background: none;
+    transition-duration: 0.5s;
+    z-index: 9999;
+    cursor: pointer;
+    color: $blanco;
+    background: $gris-6;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.ExpandButton_icon_container{
+    width: 100%;
+    height: auto;
+    // border: 1px solid fuchsia;
+}
+
+.LayerButton_container{
+    height: 3vh;
+    width: 3vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+    border: none;
+    background: none;
+    transition-duration: 0.5s;
+    z-index: 9999;
+    cursor: pointer;
+    color: $dark-background;
+    border-radius: 4px;
+}
+
+.LayerButton_icon_container{
+    width: 3vh;
+    height: auto;
+}

@@ -1,0 +1,218 @@
+@use "../../styles//variables" as *;
+
+.LayerList_container{
+    position: absolute;
+    width: auto;
+    height: calc(100% - $LowHeader - $heightHeader);
+    display: flex;
+    top: $heightHeader;
+    flex-direction: row;
+    align-items: start;
+    justify-content: center;
+    z-index: 1000;
+    // border: 1px solid mediumpurple;
+}
+
+.LayerList_layersContainer{
+    width: 20vw;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    @include glass-card-light;
+    border-radius: 0px;
+    // border: 1px solid firebrick;
+}
+
+.LayerList_header{
+    height: 3vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    margin: 1vh;
+    padding: 1vh;
+    border-radius: 4px;
+}
+
+.LayerList_header_text{
+    height: 3vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    color: $dark-background;
+    // border: 1px solid $dark-background;
+    padding: 1vh;
+}
+
+.LayerList_list{
+    height: 3vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    padding: 1vh;
+}
+
+.LayerList_itemlist{
+    height: 3vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: end;
+    color: $dark-background;
+    margin: 0.5vh;
+}
+
+.LayerList_itemlist_name{
+    height: 3vh;
+    width: calc(100% - 7vh);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    @include text
+    // border: 1px solid green;
+}
+
+.LayerList_itemlist_button{
+    height: 3vh;
+    width: 3vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    margin: 0.5vh;
+    background-color: $gris-3;
+    border-radius: 4px;
+    // border: 1px solid green;
+}
+
+.LayerList_itemlist_button:hover{
+    background-color: $gris-4;
+}
+
+.LayerList_header_expand{
+    height: 4vh;
+    width: 3vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: $blanco;
+}
+
+// .layerlist_types{
+//     width: calc(100% - 2vh);
+//     height: auto;
+//     margin-top: 1vh;
+
+// }
+
+// .LayerList_type_name{
+//     width: 100%;
+//     height: 3vh;
+
+//     color: $dark-background;
+//     @include glass-card;
+//     @include subTitle;
+
+//     // border: 1px solid mediumslateblue;
+// }
+
+// .LayerButton{
+//     width: calc(100% - 2vh);
+//     height: 3vh;
+//     margin-top: 0.6vh;
+//     margin-left: 1vh;
+
+//     display: flex;
+//     flex-direction: row;
+//     justify-content: space-between;
+//     align-items: center;
+
+//     // border: 1px solid mediumturquoise;
+// }
+
+// .LayerButton_name{
+//     width: auto;
+//     color: $dark-background;
+//     &{
+//         @include text;
+//     }
+//     &--true{
+//         @include boldtext;
+//     }
+//     // border: 1px solid mediumturquoise;
+// }
+
+// .LayerButton_button{
+//     height: 100%;
+//     aspect-ratio: 1/1;
+
+//     display: flex;
+//     flex-direction: column;
+//     justify-content: center;
+//     align-items: center;
+
+//     border-radius: 0.2vw;
+//     text-decoration: none;
+//     cursor: pointer;
+//     border: none;
+//     & {
+//         color: $dark-background;
+//         background-color: $blanco;
+//     }
+//     &--true{
+//         color: $blanco;
+//         background-color: $gris-1;
+//     }
+// }
+
+// .LayerButton_button:hover{
+//     color: $dark-background;
+//     background-color: $color-secundario-claro;
+// }
+
+// .LayerButton_button--true:hover{
+//     color: $blanco;
+//     background-color: $dark-background;
+// }
+
+// .LayerButton_clearbutton{
+//     width: calc(100% - 2vh);
+//     margin-top: 1vh;
+//     height: 3vh;
+
+//     color: $blanco;
+//     background-color: $gris-3;
+//     @include subTitle;
+
+//     border-radius: 0.2vw;
+//     text-decoration: none;
+//     cursor: pointer;
+//     border: none;
+
+//     display: flex;
+//     flex-direction: row;
+//     justify-content: center;
+//     align-items: center;
+
+//     // border: 1px solid mediumslateblue;
+// }
+
+// .LayerButton_clearbutton:hover{
+//     background-color: $gris-2;
+// }
+
+// .LayerButton_clearText{
+//     width: auto;
+//     color: $blanco;
+//     @include text;
+// }

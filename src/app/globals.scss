@@ -1,0 +1,101 @@
+@use "../styles/variables" as *;
+
+:root {
+  --header-height: 5rem;
+  --footer-height: 2.5rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  font-family: $MainFont;
+
+  color: $blanco;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.homepage_global{
+  width: 100vw;
+  height: 100vh;
+  background-image: url("/img/wallpapers/allwaze_wallpaper_4.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  justify-content: center;
+  // border: 1px solid red;
+}
+
+.homepage_items{
+  width: 50vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  // border: 1px solid greenyellow;
+}
+
+.homepage_appname{
+  width: 50vw;
+  height: 20vh;
+}
+
+.homepage_description{
+  width: 50vw;
+  height: 20vh;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  // border: 1px solid blue;
+}
+
+
+.homepage_init_button{
+  width: 50vw;
+  height: 10vh;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  // border: 1px solid rebeccapurple;
+}
+
+.homepage_info_button{
+  width: 50vw;
+  height: 50vh;
+  display: flex;
+  flex-direction: row;
+  align-items: end;
+  justify-content: center;
+  // border: 1px solid mediumvioletred;
+}
+

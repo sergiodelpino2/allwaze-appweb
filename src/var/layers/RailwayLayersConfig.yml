@@ -1,0 +1,26 @@
+railwaylayersParameters: [
+    {
+      name: "railwaylink",
+      color: "#1a4488",
+      weight: 2,
+      legend: "Red ferroviaria"
+    },
+    {
+      name: "railwaynode",
+      color: "#73B771",
+      radius: 5,
+      legend: "Nodos ferroviarios"
+    },
+    {
+      name: "railwaystationarea",
+      color: "#D5BB53",
+      weight: 1,
+      legend: "Áreas de estación"
+    },
+    {
+      name: "railwaystationnode",
+      color: "#D55151",
+      radius: 6,
+      legend: "Estaciones"
+    }
+]

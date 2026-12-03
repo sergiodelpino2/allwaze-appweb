@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');  //Poppins
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@200;400;600&display=swap');  //Roboto 
+
+//Fuentes
+$Poppins: "Poppins", sans-serif;
+$RobotoMono: 'Roboto Mono', monospace;
+
+$MainFont: $Poppins;
+$NumberFont: $RobotoMono;
+
+//colores corporativos
+$AzulIneco: #1a4488;
+$RojoIneco: #cb1823;
+$MoradoIneco:#62335f;
+
+$enaire-claro: #009FDA;
+$enaire-oscuro: #00224C;
+
+//Colores base
+$blanco: #FFFFFF;
+$gris-1: #F2F4F6;
+$gris-2: #E4E8EC;
+$gris-3: #D2D7DC;
+$gris-4: #B2BAC2;
+$gris-5: #7A838C;
+$gris-6: #49515A;
+$dark-background: #222222;
+
+$rojo: #D55151;
+$amarillo: #D5BB53;
+$verde: #73B771;
+$azul: #76BCD7;
+
+//GRADIENTES
+$gradiente-ineco: linear-gradient(135deg, $AzulIneco 0%, $MoradoIneco 50%, $RojoIneco 100%);
+$gradiente-enaire: linear-gradient(135deg, $enaire-claro 0%, $enaire-claro 35%, $enaire-oscuro 100%);
+
+$gradiente-oscuro: linear-gradient(135deg, $gris-4 0%, $gris-6 100%);
+$gradiente-medio: linear-gradient(135deg, $gris-3 0%, $gris-5 100%);
+$gradiente-suave: linear-gradient(135deg, $gris-2 0%, $gris-4 100%);
+$gradiente-claro: linear-gradient(135deg, $gris-1 0%, $gris-3 100%);
+
+$gradiente-titulo: linear-gradient(0deg, $AzulIneco 0%, $gris-1 30%, $blanco 100%);
+
+$gradiente-header: linear-gradient( to bottom, $gris-4 0%, rgba(0, 0, 0, 0) 100% );
+
+$gradiente-heatmap: linear-gradient(to right, $azul 0%, $verde 20%, $amarillo 50%, $rojo 100%);
+
+// Glassmorphism oscuro
+$gradiente-glass-dark: linear-gradient(
+  135deg,
+  #22222257 0%,
+  #2222223a 100%
+);
+
+// Glassmorphism claro
+$gradiente-glass-light: linear-gradient(
+  135deg,
+  rgba(255, 255, 255, 0.5) 0%,
+  rgba(222, 228, 234, 0.2) 100%
+);
+
+//MIXINS
+@mixin glass-card-light {
+    background: $gradiente-glass-light;
+    box-shadow:  4px 4px 12px $gris-3,
+    -4px -4px 12px $gris-4;
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+}
+
+@mixin glass-card-dark {
+    background: $gradiente-glass-dark;
+    box-shadow:  4px 4px 12px $gris-4,
+    -4px -4px 12px $gris-5;
+    backdrop-filter: blur(8px);
+    border-radius: 8px;
+}
+
+@mixin bigtitle{
+    font-family: $MainFont;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3vh;
+    font-weight: bold;
+}
+
+@mixin title{
+    font-family: $MainFont;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8vh;
+    font-weight: bold;
+}
+
+@mixin subTitle{
+    font-family: $MainFont;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5vh;
+    font-weight: normal;
+}
+
+@mixin text{
+    font-family: $MainFont;
+    font-size: 1.5vh;
+    text-decoration: none;
+}
+
+@mixin numbers{
+    font-family: $NumberFont;
+    font-size: 1.3vh;
+    text-decoration: none;
+}
+
+$heightHeader: 5vh;
+$LowHeader: 2.5vh;
+$generalMargin: 2vh;
+
+

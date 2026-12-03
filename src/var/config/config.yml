@@ -1,0 +1,16 @@
+app:
+  name: "ALLWAZE"
+  version: "1.0.0"
+
+metadata:
+  title: "ALLWAZE"
+  description: "Análisis y geolocalización de anomalías detectadas por sensores móviles durante recorridos ferroviarios."
+
+branding:
+  logo: "/img/logos/logo_ineco_blanco.png"
+
+map:
+  center:
+    latitude: 40.4168
+    longitude: -3.7038
+  zoom: 10
